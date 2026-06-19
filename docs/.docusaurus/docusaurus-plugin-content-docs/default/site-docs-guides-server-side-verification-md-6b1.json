@@ -1,0 +1,27 @@
+{
+  "id": "guides/server-side-verification",
+  "title": "Server-Side Verification",
+  "description": "The client-side library decodes JWTs for display purposes only — it does NOT verify signatures. You must verify tokens on your server before trusting any claims for authentication or access control decisions.",
+  "source": "@site/docs/guides/server-side-verification.md",
+  "sourceDirName": "guides",
+  "slug": "/guides/server-side-verification",
+  "permalink": "/docs/guides/server-side-verification",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/social-auth-react/tree/main/docs/docs/guides/server-side-verification.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "server-side-verification",
+    "title": "Server-Side Verification"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Apple Developer Console Setup",
+    "permalink": "/docs/guides/apple-setup"
+  },
+  "next": {
+    "title": "Custom Button UI",
+    "permalink": "/docs/guides/custom-buttons"
+  }
+}

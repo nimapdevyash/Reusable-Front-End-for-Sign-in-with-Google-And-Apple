@@ -1,0 +1,27 @@
+{
+  "id": "components/auth-provider",
+  "title": "AuthProvider",
+  "description": "The root context provider. Must wrap any component tree that uses Google or Apple sign-in.",
+  "source": "@site/docs/components/auth-provider.md",
+  "sourceDirName": "components",
+  "slug": "/components/auth-provider",
+  "permalink": "/docs/components/auth-provider",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/social-auth-react/tree/main/docs/docs/components/auth-provider.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "auth-provider",
+    "title": "AuthProvider"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "SocialAuthButtons",
+    "permalink": "/docs/components/social-auth-buttons"
+  },
+  "next": {
+    "title": "useGoogleAuth",
+    "permalink": "/docs/hooks/use-google-auth"
+  }
+}

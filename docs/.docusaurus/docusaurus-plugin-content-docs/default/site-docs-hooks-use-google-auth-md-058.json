@@ -1,0 +1,27 @@
+{
+  "id": "hooks/use-google-auth",
+  "title": "useGoogleAuth",
+  "description": "Provides access to the current Google authentication state and a helper to process credential responses.",
+  "source": "@site/docs/hooks/use-google-auth.md",
+  "sourceDirName": "hooks",
+  "slug": "/hooks/use-google-auth",
+  "permalink": "/docs/hooks/use-google-auth",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/social-auth-react/tree/main/docs/docs/hooks/use-google-auth.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "use-google-auth",
+    "title": "useGoogleAuth"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "AuthProvider",
+    "permalink": "/docs/components/auth-provider"
+  },
+  "next": {
+    "title": "useAppleAuth",
+    "permalink": "/docs/hooks/use-apple-auth"
+  }
+}

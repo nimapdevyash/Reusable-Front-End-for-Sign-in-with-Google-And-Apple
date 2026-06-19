@@ -1,0 +1,9 @@
+packages:
+  - '.'
+  - 'docs'
+  - 'example'
+allowBuilds:
+  '@swc/core': true
+  core-js: true
+  core-js-pure: true
+  esbuild: true

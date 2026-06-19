@@ -1,0 +1,27 @@
+{
+  "id": "hooks/use-apple-sign-in-trigger",
+  "title": "useAppleSignInTrigger",
+  "description": "Returns an async function that programmatically triggers the Apple Sign-In popup. Use this when you want a fully custom-styled button that calls Apple auth on click.",
+  "source": "@site/docs/hooks/use-apple-sign-in-trigger.md",
+  "sourceDirName": "hooks",
+  "slug": "/hooks/use-apple-sign-in-trigger",
+  "permalink": "/docs/hooks/use-apple-sign-in-trigger",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/social-auth-react/tree/main/docs/docs/hooks/use-apple-sign-in-trigger.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "use-apple-sign-in-trigger",
+    "title": "useAppleSignInTrigger"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "useGoogleOneTap",
+    "permalink": "/docs/hooks/use-google-one-tap"
+  },
+  "next": {
+    "title": "Google Developer Console Setup",
+    "permalink": "/docs/guides/google-setup"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "api/utilities",
+  "title": "Utilities Reference",
+  "description": "These are low-level utilities exported from @social-auth/react. They are used internally by the hooks and components, but are available for advanced use cases.",
+  "source": "@site/docs/api/utilities.md",
+  "sourceDirName": "api",
+  "slug": "/api/utilities",
+  "permalink": "/docs/api/utilities",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/social-auth-react/tree/main/docs/docs/api/utilities.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "utilities",
+    "title": "Utilities Reference"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Apple Types Reference",
+    "permalink": "/docs/api/apple-types"
+  },
+  "next": {
+    "title": "Basic Example",
+    "permalink": "/docs/examples/basic"
+  }
+}

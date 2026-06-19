@@ -1,0 +1,27 @@
+{
+  "id": "guides/apple-setup",
+  "title": "Apple Developer Console Setup",
+  "description": "Apple Sign-In requires an Apple Developer account ($99/year). This guide walks through the full setup.",
+  "source": "@site/docs/guides/apple-setup.md",
+  "sourceDirName": "guides",
+  "slug": "/guides/apple-setup",
+  "permalink": "/docs/guides/apple-setup",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/social-auth-react/tree/main/docs/docs/guides/apple-setup.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "apple-setup",
+    "title": "Apple Developer Console Setup"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Google Developer Console Setup",
+    "permalink": "/docs/guides/google-setup"
+  },
+  "next": {
+    "title": "Server-Side Verification",
+    "permalink": "/docs/guides/server-side-verification"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "api/apple-types",
+  "title": "Apple Types Reference",
+  "description": "AppleUser",
+  "source": "@site/docs/api/apple-types.md",
+  "sourceDirName": "api",
+  "slug": "/api/apple-types",
+  "permalink": "/docs/api/apple-types",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/social-auth-react/tree/main/docs/docs/api/apple-types.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "apple-types",
+    "title": "Apple Types Reference"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Google Types Reference",
+    "permalink": "/docs/api/google-types"
+  },
+  "next": {
+    "title": "Utilities Reference",
+    "permalink": "/docs/api/utilities"
+  }
+}

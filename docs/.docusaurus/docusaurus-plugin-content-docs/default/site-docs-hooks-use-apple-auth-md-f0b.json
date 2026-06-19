@@ -1,0 +1,27 @@
+{
+  "id": "hooks/use-apple-auth",
+  "title": "useAppleAuth",
+  "description": "Provides access to the current Apple authentication state and helpers. Also loads the Apple JS SDK on first call.",
+  "source": "@site/docs/hooks/use-apple-auth.md",
+  "sourceDirName": "hooks",
+  "slug": "/hooks/use-apple-auth",
+  "permalink": "/docs/hooks/use-apple-auth",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/social-auth-react/tree/main/docs/docs/hooks/use-apple-auth.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "use-apple-auth",
+    "title": "useAppleAuth"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "useGoogleAuth",
+    "permalink": "/docs/hooks/use-google-auth"
+  },
+  "next": {
+    "title": "useGoogleOneTap",
+    "permalink": "/docs/hooks/use-google-one-tap"
+  }
+}

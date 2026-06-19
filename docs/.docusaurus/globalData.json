@@ -1,0 +1,143 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "api/apple-types",
+              "path": "/docs/api/apple-types",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/google-types",
+              "path": "/docs/api/google-types",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "api/utilities",
+              "path": "/docs/api/utilities",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "components/apple-sign-in-button",
+              "path": "/docs/components/apple-sign-in-button",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "components/auth-provider",
+              "path": "/docs/components/auth-provider",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "components/google-sign-in-button",
+              "path": "/docs/components/google-sign-in-button",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "components/social-auth-buttons",
+              "path": "/docs/components/social-auth-buttons",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "examples/basic",
+              "path": "/docs/examples/basic",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "examples/with-next-js",
+              "path": "/docs/examples/with-next-js",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "examples/with-remix",
+              "path": "/docs/examples/with-remix",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/configuration",
+              "path": "/docs/getting-started/configuration",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/installation",
+              "path": "/docs/getting-started/installation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/quick-start",
+              "path": "/docs/getting-started/quick-start",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "guides/apple-setup",
+              "path": "/docs/guides/apple-setup",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "guides/custom-buttons",
+              "path": "/docs/guides/custom-buttons",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "guides/google-setup",
+              "path": "/docs/guides/google-setup",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "guides/server-side-verification",
+              "path": "/docs/guides/server-side-verification",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "guides/typescript",
+              "path": "/docs/guides/typescript",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "hooks/use-apple-auth",
+              "path": "/docs/hooks/use-apple-auth",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "hooks/use-apple-sign-in-trigger",
+              "path": "/docs/hooks/use-apple-sign-in-trigger",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "hooks/use-google-auth",
+              "path": "/docs/hooks/use-google-auth",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "hooks/use-google-one-tap",
+              "path": "/docs/hooks/use-google-one-tap",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/docs/",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/docs/",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

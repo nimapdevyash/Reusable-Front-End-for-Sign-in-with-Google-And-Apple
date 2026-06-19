@@ -1,0 +1,23 @@
+{
+  "id": "examples/with-remix",
+  "title": "Remix Example",
+  "description": "Remix renders on the server by default. Use ClientOnly (from remix-utils) or a useEffect-gated render to avoid hydration mismatches.",
+  "source": "@site/docs/examples/with-remix.md",
+  "sourceDirName": "examples",
+  "slug": "/examples/with-remix",
+  "permalink": "/docs/examples/with-remix",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/social-auth-react/tree/main/docs/docs/examples/with-remix.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "with-remix",
+    "title": "Remix Example"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Next.js Example",
+    "permalink": "/docs/examples/with-next-js"
+  }
+}

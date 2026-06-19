@@ -1,0 +1,27 @@
+{
+  "id": "api/google-types",
+  "title": "Google Types Reference",
+  "description": "GoogleUser",
+  "source": "@site/docs/api/google-types.md",
+  "sourceDirName": "api",
+  "slug": "/api/google-types",
+  "permalink": "/docs/api/google-types",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/social-auth-react/tree/main/docs/docs/api/google-types.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "google-types",
+    "title": "Google Types Reference"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "TypeScript Guide",
+    "permalink": "/docs/guides/typescript"
+  },
+  "next": {
+    "title": "Apple Types Reference",
+    "permalink": "/docs/api/apple-types"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "components/social-auth-buttons",
+  "title": "SocialAuthButtons",
+  "description": "A convenience component that renders both ` and ` in a single layout-managed container. Use this when you want both buttons with minimal wiring.",
+  "source": "@site/docs/components/social-auth-buttons.md",
+  "sourceDirName": "components",
+  "slug": "/components/social-auth-buttons",
+  "permalink": "/docs/components/social-auth-buttons",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/social-auth-react/tree/main/docs/docs/components/social-auth-buttons.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "social-auth-buttons",
+    "title": "SocialAuthButtons"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "AppleSignInButton",
+    "permalink": "/docs/components/apple-sign-in-button"
+  },
+  "next": {
+    "title": "AuthProvider",
+    "permalink": "/docs/components/auth-provider"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "examples/with-next-js",
+  "title": "Next.js Example",
+  "description": "App Router (Next.js 13+)",
+  "source": "@site/docs/examples/with-next-js.md",
+  "sourceDirName": "examples",
+  "slug": "/examples/with-next-js",
+  "permalink": "/docs/examples/with-next-js",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/social-auth-react/tree/main/docs/docs/examples/with-next-js.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "with-next-js",
+    "title": "Next.js Example"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Basic Example",
+    "permalink": "/docs/examples/basic"
+  },
+  "next": {
+    "title": "Remix Example",
+    "permalink": "/docs/examples/with-remix"
+  }
+}

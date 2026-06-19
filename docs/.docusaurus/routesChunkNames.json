@@ -1,0 +1,114 @@
+{
+  "/docs-755": {
+    "__comp": "5e95c892",
+    "__context": {
+      "plugin": "aba21aa0"
+    }
+  },
+  "/docs-7dd": {
+    "__comp": "a7bd4aaa",
+    "__props": "0058b4c6"
+  },
+  "/docs-2e8": {
+    "__comp": "a94703ab"
+  },
+  "/docs/-698": {
+    "__comp": "17896441",
+    "content": "0e384e19"
+  },
+  "/docs/api/apple-types-a99": {
+    "__comp": "17896441",
+    "content": "2afcac70"
+  },
+  "/docs/api/google-types-d9d": {
+    "__comp": "17896441",
+    "content": "9a947c90"
+  },
+  "/docs/api/utilities-0de": {
+    "__comp": "17896441",
+    "content": "0f3e4875"
+  },
+  "/docs/components/apple-sign-in-button-64b": {
+    "__comp": "17896441",
+    "content": "a6dbd632"
+  },
+  "/docs/components/auth-provider-9ba": {
+    "__comp": "17896441",
+    "content": "3c920a50"
+  },
+  "/docs/components/google-sign-in-button-e08": {
+    "__comp": "17896441",
+    "content": "fdbe2772"
+  },
+  "/docs/components/social-auth-buttons-e3c": {
+    "__comp": "17896441",
+    "content": "086ff5f2"
+  },
+  "/docs/examples/basic-da9": {
+    "__comp": "17896441",
+    "content": "df235e99"
+  },
+  "/docs/examples/with-next-js-a53": {
+    "__comp": "17896441",
+    "content": "84d59019"
+  },
+  "/docs/examples/with-remix-e45": {
+    "__comp": "17896441",
+    "content": "56d27eaf"
+  },
+  "/docs/getting-started/configuration-468": {
+    "__comp": "17896441",
+    "content": "009f1e98"
+  },
+  "/docs/getting-started/installation-267": {
+    "__comp": "17896441",
+    "content": "54f44165"
+  },
+  "/docs/getting-started/quick-start-09c": {
+    "__comp": "17896441",
+    "content": "588bd741"
+  },
+  "/docs/guides/apple-setup-65c": {
+    "__comp": "17896441",
+    "content": "ca812789"
+  },
+  "/docs/guides/custom-buttons-495": {
+    "__comp": "17896441",
+    "content": "98c6cf6e"
+  },
+  "/docs/guides/google-setup-bec": {
+    "__comp": "17896441",
+    "content": "79f0a852"
+  },
+  "/docs/guides/server-side-verification-5e2": {
+    "__comp": "17896441",
+    "content": "6b19ed90"
+  },
+  "/docs/guides/typescript-df5": {
+    "__comp": "17896441",
+    "content": "2af6d897"
+  },
+  "/docs/hooks/use-apple-auth-8d1": {
+    "__comp": "17896441",
+    "content": "f0b77223"
+  },
+  "/docs/hooks/use-apple-sign-in-trigger-f09": {
+    "__comp": "17896441",
+    "content": "e654a5ed"
+  },
+  "/docs/hooks/use-google-auth-9f5": {
+    "__comp": "17896441",
+    "content": "058b93a0"
+  },
+  "/docs/hooks/use-google-one-tap-c3b": {
+    "__comp": "17896441",
+    "content": "2c2209d4"
+  },
+  "/-e5f": {
+    "__comp": "1df93b7f",
+    "__context": {
+      "plugin": "a7456010"
+    },
+    "config": "5e9f5e1a"
+  }
+}

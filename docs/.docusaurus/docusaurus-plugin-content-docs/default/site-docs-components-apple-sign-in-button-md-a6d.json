@@ -1,0 +1,27 @@
+{
+  "id": "components/apple-sign-in-button",
+  "title": "AppleSignInButton",
+  "description": "Renders the official Apple Sign-In button using the Apple JS SDK. The button is rendered by Apple's script tag loaded from appleid.cdn-apple.com.",
+  "source": "@site/docs/components/apple-sign-in-button.md",
+  "sourceDirName": "components",
+  "slug": "/components/apple-sign-in-button",
+  "permalink": "/docs/components/apple-sign-in-button",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/social-auth-react/tree/main/docs/docs/components/apple-sign-in-button.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "apple-sign-in-button",
+    "title": "AppleSignInButton"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "GoogleSignInButton",
+    "permalink": "/docs/components/google-sign-in-button"
+  },
+  "next": {
+    "title": "SocialAuthButtons",
+    "permalink": "/docs/components/social-auth-buttons"
+  }
+}

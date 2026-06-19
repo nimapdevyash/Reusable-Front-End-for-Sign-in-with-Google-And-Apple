@@ -1,0 +1,27 @@
+{
+  "id": "guides/custom-buttons",
+  "title": "Custom Button UI",
+  "description": "While this library's official buttons render the SDK-provided UI, you can build completely custom-styled buttons by using the hook-based API.",
+  "source": "@site/docs/guides/custom-buttons.md",
+  "sourceDirName": "guides",
+  "slug": "/guides/custom-buttons",
+  "permalink": "/docs/guides/custom-buttons",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/social-auth-react/tree/main/docs/docs/guides/custom-buttons.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "custom-buttons",
+    "title": "Custom Button UI"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Server-Side Verification",
+    "permalink": "/docs/guides/server-side-verification"
+  },
+  "next": {
+    "title": "TypeScript Guide",
+    "permalink": "/docs/guides/typescript"
+  }
+}

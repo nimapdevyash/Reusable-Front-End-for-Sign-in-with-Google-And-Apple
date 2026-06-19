@@ -1,0 +1,27 @@
+{
+  "id": "guides/google-setup",
+  "title": "Google Developer Console Setup",
+  "description": "This guide walks through creating a Google OAuth 2.0 Client ID from scratch.",
+  "source": "@site/docs/guides/google-setup.md",
+  "sourceDirName": "guides",
+  "slug": "/guides/google-setup",
+  "permalink": "/docs/guides/google-setup",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/social-auth-react/tree/main/docs/docs/guides/google-setup.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "google-setup",
+    "title": "Google Developer Console Setup"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "useAppleSignInTrigger",
+    "permalink": "/docs/hooks/use-apple-sign-in-trigger"
+  },
+  "next": {
+    "title": "Apple Developer Console Setup",
+    "permalink": "/docs/guides/apple-setup"
+  }
+}

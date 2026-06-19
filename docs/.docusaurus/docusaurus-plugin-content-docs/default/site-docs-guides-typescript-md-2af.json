@@ -1,0 +1,27 @@
+{
+  "id": "guides/typescript",
+  "title": "TypeScript Guide",
+  "description": "@social-auth/react is written in TypeScript and ships its own type declarations. No @types/* package needed.",
+  "source": "@site/docs/guides/typescript.md",
+  "sourceDirName": "guides",
+  "slug": "/guides/typescript",
+  "permalink": "/docs/guides/typescript",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/social-auth-react/tree/main/docs/docs/guides/typescript.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "typescript",
+    "title": "TypeScript Guide"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Custom Button UI",
+    "permalink": "/docs/guides/custom-buttons"
+  },
+  "next": {
+    "title": "Google Types Reference",
+    "permalink": "/docs/api/google-types"
+  }
+}

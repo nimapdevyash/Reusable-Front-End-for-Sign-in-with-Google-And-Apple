@@ -1,0 +1,27 @@
+{
+  "id": "examples/basic",
+  "title": "Basic Example",
+  "description": "A complete minimal example with both sign-in buttons and a signed-in user display.",
+  "source": "@site/docs/examples/basic.md",
+  "sourceDirName": "examples",
+  "slug": "/examples/basic",
+  "permalink": "/docs/examples/basic",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/social-auth-react/tree/main/docs/docs/examples/basic.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "basic",
+    "title": "Basic Example"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Utilities Reference",
+    "permalink": "/docs/api/utilities"
+  },
+  "next": {
+    "title": "Next.js Example",
+    "permalink": "/docs/examples/with-next-js"
+  }
+}

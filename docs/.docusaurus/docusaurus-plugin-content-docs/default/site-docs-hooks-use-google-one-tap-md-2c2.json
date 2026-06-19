@@ -1,0 +1,27 @@
+{
+  "id": "hooks/use-google-one-tap",
+  "title": "useGoogleOneTap",
+  "description": "Activates the Google One Tap floating sign-in prompt. Users see a card in the upper-right corner of the browser and can sign in with a single click.",
+  "source": "@site/docs/hooks/use-google-one-tap.md",
+  "sourceDirName": "hooks",
+  "slug": "/hooks/use-google-one-tap",
+  "permalink": "/docs/hooks/use-google-one-tap",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/your-org/social-auth-react/tree/main/docs/docs/hooks/use-google-one-tap.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "use-google-one-tap",
+    "title": "useGoogleOneTap"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "useAppleAuth",
+    "permalink": "/docs/hooks/use-apple-auth"
+  },
+  "next": {
+    "title": "useAppleSignInTrigger",
+    "permalink": "/docs/hooks/use-apple-sign-in-trigger"
+  }
+}
